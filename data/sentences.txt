@@ -1,0 +1,102 @@
+# id<TAB>sentence. Same words get recorded twice: once confident, once unsure.
+# Rules: no hedges (maybe, I think, probably), no fillers (uh, um), no punctuation.
+s001	Use Redis for the session cache
+s002	Put the queue in Postgres
+s003	Ship it behind a feature flag
+s004	Store the images in S3
+s005	Write the backend in Go
+s006	Run the jobs on a cron schedule
+s007	Cache the results for an hour
+s008	Shard the table by user id
+s009	Deploy it on Kubernetes
+s010	Keep the logs for thirty days
+s011	Add an index on the email column
+s012	Use GraphQL for the mobile app
+s013	Retry the request three times
+s014	Move the auth logic into middleware
+s015	Rewrite the parser in Rust
+s016	Split the monolith into two services
+s017	Use websockets for the live updates
+s018	Put a load balancer in front
+s019	Batch the writes every second
+s020	Store the config in environment variables
+s021	Use SQLite for the local copy
+s022	Pin the dependency to version two
+s023	Run the tests on every commit
+s024	Use a message queue between them
+s025	Hash the passwords with bcrypt
+s026	Put the API behind a gateway
+s027	Denormalize the orders table
+s028	Use server side rendering for the landing page
+s029	Rate limit the login endpoint
+s030	Keep the state in the URL
+s031	Use a monorepo for both apps
+s032	Store the events in Kafka
+s033	Precompute the daily totals overnight
+s034	Use UUIDs for the primary keys
+s035	Return a 404 for missing users
+s036	Paginate with a cursor
+s037	Compress the responses with gzip
+s038	Validate the input on the server
+s039	Use React for the dashboard
+s040	Send the emails from a background worker
+s041	Migrate the data over the weekend
+s042	Use a CDN for the static files
+s043	Lock the row before updating it
+s044	Store timestamps in UTC
+s045	Use soft deletes for the accounts
+s046	Put the secrets in the vault
+s047	Use a read replica for the reports
+s048	Debounce the search input
+s049	Cache the token in memory
+s050	Fall back to the old endpoint
+s051	Log every failed payment
+s052	Use protobuf for the internal calls
+s053	Run the migration before the deploy
+s054	Put the business logic in the service layer
+s055	Use TypeScript for the new code
+s056	Stream the file instead of loading it
+s057	Keep one database per service
+s058	Use optimistic locking here
+s059	Expire the session after a day
+s060	Use a bloom filter for the lookup
+s061	Put the model behind an HTTP endpoint
+s062	Run inference on the GPU box
+s063	Quantize the model to eight bits
+s064	Use a smaller batch size
+s065	Freeze the encoder layers
+s066	Train for three epochs
+s067	Use the validation set for early stopping
+s068	Normalize the audio before training
+s069	Sample at twenty four kilohertz
+s070	Use LoRA for the fine tune
+s071	Set the learning rate to one e minus four
+s072	Evaluate on the held out speakers
+s073	Log the metrics to the dashboard
+s074	Store the checkpoints every thousand steps
+s075	Use mixed precision training
+s076	Drop the examples longer than ten seconds
+s077	Average the hidden states over time
+s078	Probe the middle layers first
+s079	Use logistic regression for the probe
+s080	Split by sentence not by clip
+s081	Use the same words for both versions
+s082	Record in a quiet room
+s083	Keep the microphone at the same distance
+s084	Label the clips by filename
+s085	Use the newest checkpoint
+s086	Rent one GPU for the weekend
+s087	Use the Cornell cluster for training
+s088	Merge the branch on Friday
+s089	Tag the release as version one
+s090	Roll back if the error rate doubles
+s091	Alert on the p99 latency
+s092	Put the tracker in a spreadsheet
+s093	Write the design doc first
+s094	Cut the scope to one feature
+s095	Hire a contractor for the frontend
+s096	Charge per seat
+s097	Launch in the spring
+s098	Talk to ten users this week
+s099	Price it at twenty dollars a month
+s100	Build the demo before the pitch

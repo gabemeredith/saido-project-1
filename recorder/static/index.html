@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prosody Recorder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Prosody Recorder</h1>
+    <label>Speaker <input id="speaker" placeholder="e.g. gabe" maxlength="32" autocomplete="off"></label>
+    <button id="start-mic">Enable mic</button>
+    <span id="progress" class="muted"></span>
+  </header>
+
+  <main>
+    <section id="card" class="card idle">
+      <div id="cond" class="cond">...</div>
+      <div id="hint" class="hint"></div>
+      <div id="sentence" class="sentence">Enter a speaker name, then click "Enable mic".</div>
+      <div class="meter"><div id="level"></div></div>
+      <div class="controls">
+        <button id="rec" class="big" disabled>● Record <kbd>Space</kbd></button>
+        <button id="redo" disabled>Redo last <kbd>R</kbd></button>
+        <button id="play" disabled>Play last <kbd>P</kbd></button>
+        <button id="prev">← Prev</button>
+        <button id="next">Next →</button>
+      </div>
+      <div id="flash" class="flash"></div>
+      <div id="up-next" class="muted"></div>
+    </section>
+
+    <section>
+      <h2>Progress <span class="muted">(each sentence = two cells: <b class="c">C</b>onfident, <b class="u">U</b>nsure. Click to jump.)</span></h2>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <details>
+      <summary>How to record good pairs (read once)</summary>
+      <ul>
+        <li><b>Say exactly the words on screen.</b> No "uh", no "maybe", no "I think". Only your tone may differ. If the words differ, the model can learn words instead of tone and the experiment proves nothing.</li>
+        <li><b>Confident:</b> flat or falling pitch at the end, steady pace, no pauses. Like you've decided.</li>
+        <li><b>Unsure:</b> rising pitch at the end (like a question), slower, a hesitant pause somewhere in the middle. Like you're checking.</li>
+        <li>Each sentence's order alternates (sometimes confident first, sometimes unsure first) so "second reading is smoother" can't sneak in as a signal.</li>
+        <li>Silence at the start and end is trimmed automatically. Pauses in the middle are kept.</li>
+        <li>Keys: <kbd>Space</kbd> start/stop (stop saves and advances), <kbd>Esc</kbd> cancel a take, <kbd>R</kbd> redo the last saved take, <kbd>P</kbd> play the last take, <kbd>←</kbd>/<kbd>→</kbd> move.</li>
+      </ul>
+    </details>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

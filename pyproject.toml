@@ -1,0 +1,18 @@
+[project]
+name = "prosody-probe"
+version = "0.1.0"
+description = "Does a speech-to-speech model hear confidence in your voice? Probe it, then fine-tune it to act on it."
+requires-python = ">=3.10"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+probe = ["numpy>=1.26", "scikit-learn>=1.4", "librosa>=0.10"]
+
+[tool.uv]
+default-groups = ["dev", "probe"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Spurious matmul warnings from numpy + macOS Accelerate; harmless.
+filterwarnings = ["ignore:.*encountered in matmul:RuntimeWarning"]

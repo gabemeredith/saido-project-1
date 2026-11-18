@@ -1,0 +1,17 @@
+# Audio and derived data stay local (voice recordings are personal data)
+data/recordings/*
+!data/recordings/.gitkeep
+data/generated/
+features/
+results/
+checkpoints/
+*.wav
+*.npz
+*.safetensors
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
